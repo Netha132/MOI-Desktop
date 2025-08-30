@@ -1,0 +1,29 @@
+.homeBG{
+     position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.startBtn{
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: auto;
+    cursor: pointer;
+}
+
+.startBtnContainer{
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    outline: none;
+    height: auto;
+    cursor: pointer;
+    border: none;
+    background: none;
+}
